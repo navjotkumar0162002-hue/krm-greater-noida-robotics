@@ -1,0 +1,422 @@
+{
+  "portfolio": {
+    "school": "KRM Greater Noida",
+    "safety": "This is an educational prototype, not certified firefighting equipment. Test only with a supervised, safe water target. Protect electronics from leaks, use suitable power supplies and provide a manual power cut-off. Do not test with real flames, live electrical fires, oil fires or chemical fires. Water must never be used on energised electrical equipment or flammable-liquid fires.",
+    "outcomes": [
+      "Convert an idea into a working physical model.",
+      "Use computational thinking, conditions, loops and event-based programming.",
+      "Connect controllers with sensors, displays, motors and motor drivers.",
+      "Test systems methodically and troubleshoot mechanical, electrical and software issues.",
+      "Relate classroom projects to transport, manufacturing, construction, agriculture, interactive devices and safety research.",
+      "Explain a project's purpose, working principle, learning outcomes and limitations."
+    ],
+    "summary": "Together, these projects take learners from mechanical construction to sensor-based robotics, wireless control, interactive electronics and environmental monitoring. Students practise the engineering cycle: plan, build, program, test, observe and improve."
+  },
+  "projects": [
+    {
+      "id": "gymnast",
+      "title": "Gymnast",
+      "platform": "LEGO Education WeDo",
+      "category": "Mechanical builds",
+      "overview": "The Gymnast is a motorised LEGO model that demonstrates how a simple mechanical arrangement can create repeated movement. A motor turns a mechanism connected to the gymnast figure, producing a controlled motion. Students investigate how the motor, frame, axles and connecting parts work together.",
+      "steps": [
+        "The motor provides rotary motion to the mechanism.",
+        "The connected axle or linkage transfers this motion to the gymnast model.",
+        "A program starts, stops or repeats the movement.",
+        "Students observe the movement and adjust the structure to improve stability and smoothness."
+      ],
+      "objectives": [
+        "Identify a motor as an actuator that converts electrical energy into mechanical movement.",
+        "Explore how axles, gears and linkages transfer motion.",
+        "Build a stable frame and understand the importance of alignment.",
+        "Program a motor sequence and test repeated movement.",
+        "Develop observation, teamwork and debugging skills."
+      ],
+      "applications": [
+        "Moving toys and animated displays.",
+        "Repetitive movement mechanisms in exercise or rehabilitation equipment.",
+        "Simple repetitive-motion mechanisms used in automated production."
+      ],
+      "skills": "Mechanical construction, motor control, sequencing, testing and iterative design.",
+      "images": [
+        {
+          "src": "assets/projects/gymnast.jpg",
+          "alt": "LEGO WeDo gymnast model"
+        }
+      ],
+      "pages": "3"
+    },
+    {
+      "id": "line-following-robot",
+      "title": "Line Following Robot",
+      "platform": "LEGO Education SPIKE Prime",
+      "category": "Autonomous robots",
+      "overview": "The Line Following Robot is an autonomous mobile robot that follows a marked route. A colour or reflected-light sensor detects the contrast between the line and the floor. The SPIKE Prime program uses sensor readings to adjust the motors and keep the robot on the path.",
+      "steps": [
+        "The sensor continuously reads the surface beneath or in front of it.",
+        "The program compares the reading with a calibrated threshold.",
+        "The robot adjusts left and right motor speeds or directions to correct its path.",
+        "The process repeats while the robot follows the line."
+      ],
+      "objectives": [
+        "Understand how a colour or reflected-light sensor detects a line.",
+        "Connect sensor readings with motor movement.",
+        "Use loops, conditions and motor commands to create a line-following algorithm.",
+        "Calibrate sensor thresholds for reliable performance.",
+        "Understand feedback and correction in autonomous systems."
+      ],
+      "applications": [
+        "Automated guided vehicles in factories and warehouses.",
+        "Material movement systems in hospitals and logistics centres.",
+        "Educational autonomous-robotics challenges."
+      ],
+      "skills": "Sensor calibration, algorithms, feedback control, motor coordination and debugging.",
+      "images": [
+        {
+          "src": "assets/projects/line-following-robot.jpg",
+          "alt": "Front view of the LEGO SPIKE Prime line-following robot",
+          "caption": "Front view"
+        },
+        {
+          "src": "assets/projects/line-following-robot-framed.jpg",
+          "alt": "LEGO SPIKE Prime line-following robot inside its framed build",
+          "caption": "Framed build"
+        }
+      ],
+      "pages": "4"
+    },
+    {
+      "id": "obstacle-avoiding-robot",
+      "title": "Obstacle Avoiding Robot",
+      "platform": "Arduino UNO, motor driver and ultrasonic distance sensor(s)",
+      "category": "Autonomous robots",
+      "overview": "This mobile robot uses an ultrasonic sensor to detect objects in its path. The sensor sends an ultrasonic pulse and measures the returning echo to estimate distance. Arduino UNO processes the distance and controls the motors through a motor driver so the robot can stop, turn or move around an obstacle.",
+      "steps": [
+        "The ultrasonic sensor measures the distance to an object.",
+        "Arduino reads the distance and compares it with a preset safety threshold.",
+        "If an obstacle is too close, Arduino changes the motor commands to stop or turn.",
+        "When the path is clear, the robot continues moving."
+      ],
+      "objectives": [
+        "Explain the basic working principle of an ultrasonic distance sensor.",
+        "Read sensor information using Arduino UNO.",
+        "Use if/else conditions to make movement decisions.",
+        "Understand why DC motors require a motor-driver module.",
+        "Set and test obstacle-detection distances and troubleshoot wiring or code."
+      ],
+      "applications": [
+        "Collision-avoidance demonstrations for mobile robots.",
+        "Basic navigation in service and delivery robot prototypes.",
+        "Assistive prototypes that detect nearby objects."
+      ],
+      "skills": "Arduino programming, distance measurement, motor-driver control, decision-making and circuit integration.",
+      "images": [
+        {
+          "src": "assets/projects/obstacle-avoiding-robot.jpg",
+          "alt": "Obstacle-avoiding robot prototype"
+        }
+      ],
+      "pages": "5"
+    },
+    {
+      "id": "crane",
+      "title": "Crane",
+      "platform": "LEGO Education WeDo",
+      "category": "Mechanical builds",
+      "overview": "The Crane project is a model of a lifting machine. A motor drives a spool or pulley arrangement that winds and unwinds a cord to raise and lower a load. The frame supports the lifting mechanism and allows students to explore stability, force and controlled movement.",
+      "steps": [
+        "The motor rotates the spool or lifting mechanism.",
+        "The cord winds around the spool to raise the load.",
+        "Reversing the motor unwinds the cord and lowers the load.",
+        "The model must remain stable while carrying its load."
+      ],
+      "objectives": [
+        "Identify the main parts of a crane and their functions.",
+        "Understand how rotary motion can create vertical lifting movement.",
+        "Explore load, balance and structural stability.",
+        "Program the motor to lift and lower a load.",
+        "Test the model safely and improve its strength and balance."
+      ],
+      "applications": [
+        "Construction cranes and building-site lifting equipment.",
+        "Warehouse hoists and workshop lifting systems.",
+        "Loading equipment used in ports and factories."
+      ],
+      "skills": "Mechanical systems, structural stability, motor sequencing, safe testing and design improvement.",
+      "images": [
+        {
+          "src": "assets/projects/crane.jpg",
+          "alt": "LEGO WeDo crane prototype"
+        }
+      ],
+      "pages": "6"
+    },
+    {
+      "id": "rc-car",
+      "title": "RC Car",
+      "platform": "Arduino UNO, Bluetooth module and motor driver",
+      "category": "Wireless control",
+      "overview": "The RC Car is a four-wheel vehicle controlled wirelessly from a paired smartphone or Bluetooth controller. The Bluetooth module receives movement commands. Arduino UNO interprets the commands and sends signals to the motor driver, which controls the DC motors.",
+      "steps": [
+        "A paired Bluetooth controller sends a command such as forward, reverse, left, right or stop.",
+        "The Bluetooth module passes the received command to Arduino UNO.",
+        "Arduino selects the required motor direction and speed.",
+        "The motor driver supplies controlled power to the motors."
+      ],
+      "objectives": [
+        "Understand short-range Bluetooth communication.",
+        "Use character-based commands to control a robot.",
+        "Program Arduino to interpret commands and control motor direction.",
+        "Explain the role of an H-bridge motor driver.",
+        "Test wireless range, turning, stopping and response."
+      ],
+      "applications": [
+        "Wireless control of educational and hobby robots.",
+        "Remote-operated inspection vehicles in difficult-to-access locations.",
+        "Tele-operated robotic prototypes."
+      ],
+      "skills": "Wireless communication, Arduino coding, command processing, motor control and system integration.",
+      "images": [
+        {
+          "src": "assets/projects/rc-car.jpg",
+          "alt": "Four-wheel Arduino Bluetooth RC car prototype"
+        }
+      ],
+      "pages": "7"
+    },
+    {
+      "id": "plant-pollination",
+      "title": "Plant and Pollination",
+      "platform": "LEGO Education WeDo",
+      "category": "Science & environment",
+      "overview": "The LEGO WeDo Flower project introduces the role of flowers in plant reproduction and pollination. The model helps learners understand how flowers attract pollinators such as bees and butterflies. As pollinators move between flowers, pollen can be transferred, helping flowering plants reproduce and form seeds; in many plants, this process also supports fruit development.",
+      "steps": [
+        "Learners build a flower model using LEGO WeDo components.",
+        "They identify the main flower parts and discuss their functions.",
+        "Flowers may provide nectar and pollen that attract pollinators.",
+        "Bees, butterflies and other pollinators can carry pollen between flowers.",
+        "Pollination supports fertilisation and seed formation in flowering plants."
+      ],
+      "objectives": [
+        "Identify basic flower parts and describe their functions.",
+        "Explain pollination as the transfer of pollen between flowers.",
+        "Recognise the role of bees, butterflies and other pollinators.",
+        "Understand why plants and pollinators depend on one another.",
+        "Use a model to explain a real-life plant reproduction process."
+      ],
+      "applications": [
+        "Creating pollinator-friendly gardens and green spaces.",
+        "Understanding crop pollination in agriculture and food production.",
+        "Promoting biodiversity and the protection of bees and butterflies."
+      ],
+      "skills": "LEGO construction, observation, sequencing, understanding plant life cycles, environmental awareness and explaining pollination.",
+      "images": [
+        {
+          "src": "assets/projects/plant-pollination.jpg",
+          "alt": "LEGO WeDo flower and pollination model"
+        }
+      ],
+      "pages": "8",
+      "notes": [
+        {
+          "title": "Portfolio naming",
+          "text": "The project index calls this project “Flower”; the project page is titled “Plant and Pollination”."
+        }
+      ]
+    },
+    {
+      "id": "cat-mood-display",
+      "title": "Touch-Activated Cat Mood Display",
+      "platform": "Microcontroller-based touch input with LED display (as described by the project creator)",
+      "category": "Interactive electronics",
+      "overview": "This interactive project responds when a user touches or activates its touch input. A cat face is shown using LEDs or an LED display. When the touch input is detected, the program changes the cat's expression or mood—for example, from normal to happy, surprised, sleepy or another programmed expression. The display communicates the selected mood through a simple animated or pixel-style face.",
+      "steps": [
+        "The touch input detects a user's touch or activation.",
+        "The controller reads the input and identifies the event.",
+        "The program selects a corresponding cat mood or expression.",
+        "The LED display updates the eyes, mouth or face pattern to show the new mood.",
+        "The system can return to a default face or cycle through expressions according to the program."
+      ],
+      "objectives": [
+        "Understand touch as an interactive input method.",
+        "Learn the input–process–output sequence in an embedded system.",
+        "Create simple LED patterns or pixel expressions for different moods.",
+        "Use conditions or state changes to select a facial expression.",
+        "Design a clear, friendly interface and test how reliably it responds to touch."
+      ],
+      "applications": [
+        "Interactive toys and expressive electronic companions.",
+        "Touch-responsive displays in exhibitions and learning spaces.",
+        "Simple human–machine interfaces and educational electronics projects."
+      ],
+      "skills": "Touch sensing, event-based programming, LED pattern design, state management, creativity and user-interface design.",
+      "images": [
+        {
+          "src": "assets/projects/cat-mood-display.jpg",
+          "alt": "Cat mood display prototype with LED screen, buttons and buzzer"
+        }
+      ],
+      "pages": "9",
+      "notes": [
+        {
+          "title": "Build-specific note",
+          "text": "The uploaded prototype photo shows a small display, several push buttons and a buzzer on a circuit board. The project description follows the clarification that the intended interaction is touch-activated and changes a cat-face mood on an LED display. Confirm the exact touch sensor and display type against the final circuit."
+        }
+      ]
+    },
+    {
+      "id": "smart-agriculture",
+      "title": "Smart Agriculture System",
+      "platform": "BBC micro:bit with suitable environmental sensors",
+      "category": "Science & environment",
+      "overview": "The Smart Agriculture System demonstrates how a microcontroller can monitor growing conditions. A soil-moisture sensor can measure how wet or dry the soil is, while optional sensors may monitor temperature or light. The micro:bit processes the readings and displays a status or alert. With an appropriate driver and pump, the design can be extended to automate watering.",
+      "steps": [
+        "Sensors collect information such as soil moisture, temperature or light, depending on the connected components.",
+        "The micro:bit reads the sensor values through suitable input connections.",
+        "The program compares readings with chosen thresholds.",
+        "The LED display or another output communicates whether the plant needs attention.",
+        "An optional pump-control stage can be added using a suitable driver and separate power supply."
+      ],
+      "objectives": [
+        "Understand how sensors collect environmental information.",
+        "Read and interpret soil-moisture, temperature or light values where those sensors are fitted.",
+        "Use conditions and thresholds to classify growing conditions.",
+        "Display readings or alerts using the micro:bit.",
+        "Explore how monitoring and controlled watering can reduce water waste."
+      ],
+      "applications": [
+        "Monitoring plants in gardens, nurseries and small farms.",
+        "Greenhouse monitoring and irrigation prototypes.",
+        "Educational projects about precision agriculture and sustainability."
+      ],
+      "skills": "Environmental sensing, data interpretation, conditional programming, sustainability and automation.",
+      "images": [
+        {
+          "src": "assets/projects/smart-agriculture.jpg",
+          "alt": "Smart Agriculture System prototype with ultrasonic sensor"
+        }
+      ],
+      "pages": "10"
+    },
+    {
+      "id": "firefighting-robot",
+      "title": "Firefighting Robot",
+      "platform": "Arduino Mega 2560; wheeled robot with water reservoir and delivery tube",
+      "category": "Autonomous robots",
+      "overview": "The Firefighting Robot is a mobile educational prototype designed to approach a small target area and direct water towards it. The controller for this project is Arduino Mega 2560. The photographed build shows a wheeled robot carrying a water reservoir and flexible tubing with a front-mounted outlet mechanism. The robot is not described as smartphone- or mobile-app-controlled. Its movement and water-delivery behaviour are controlled by the Arduino Mega 2560 program and the connected hardware.",
+      "steps": [
+        "Arduino Mega 2560 acts as the main controller and runs the programmed logic.",
+        "The drive motor driver receives control signals from the Mega and powers the robot's DC motors.",
+        "A water pump or controlled valve, if installed in the final circuit, moves water from the reservoir through the tube.",
+        "A suitable sensor input can trigger an alert or response if fitted; otherwise, the prototype may use a wired or manual control input.",
+        "The program stops movement and water delivery when the programmed stop condition is reached."
+      ],
+      "objectives": [
+        "Identify Arduino Mega 2560 as the main controller for the project.",
+        "Understand how a controller coordinates motor drivers, sensors and output devices.",
+        "Learn DC motor direction control through a motor-driver module.",
+        "Explore the operation of a water reservoir, pump and delivery tube.",
+        "Develop conditional logic for a detection input or operator command, depending on the final build.",
+        "Practise safe mounting, wiring, leak checks, testing and troubleshooting."
+      ],
+      "applications": [
+        "Educational demonstrations of robotics and fire-response concepts.",
+        "Remote inspection and first-response research prototypes for controlled environments.",
+        "Exploration of robotic platforms designed to keep people away from hazardous areas."
+      ],
+      "skills": "Arduino Mega programming, motor-driver control, sensor integration where fitted, fluid delivery, mechanical design, safety planning and troubleshooting.",
+      "images": [
+        {
+          "src": "assets/projects/firefighting-robot.jpg",
+          "alt": "Wheeled firefighting robot prototype with water reservoir and tubing"
+        }
+      ],
+      "pages": "11–12",
+      "notes": [
+        {
+          "title": "Build-specific note",
+          "text": "The photograph confirms a wheeled platform, reservoir and tubing, but does not establish the exact sensor, pump, valve or control circuit. This project is specified as Arduino Mega 2560-controlled, not mobile-phone-controlled."
+        }
+      ],
+      "safety": true
+    },
+    {
+      "id": "air-mouse",
+      "title": "Air Mouse",
+      "platform": "ESP32 development board, MPU6050 motion sensor, push buttons and battery-powered prototype",
+      "category": "Wireless control",
+      "overview": "The Air Mouse is a motion-controlled input device that allows a user to move a computer cursor by moving the handheld controller through the air. The ESP32 acts as the main controller, while the MPU6050 motion sensor measures acceleration and rotational movement. The controller processes these readings to estimate hand movement and translate it into cursor movement. The push buttons can be programmed for mouse actions such as left-click, right-click or selection. The ESP32 can communicate with a computer wirelessly when suitable Bluetooth or Wi-Fi mouse/keyboard firmware and host support are configured.",
+      "steps": [
+        "Motion sensing: the MPU6050 contains an accelerometer and gyroscope that measure movement and rotation along multiple axes.",
+        "Data processing: the ESP32 reads the sensor data, applies calibration and filtering, and calculates the direction and amount of movement.",
+        "Cursor control: the processed movement is converted into horizontal and vertical cursor commands.",
+        "Button input: the two push buttons can be assigned to mouse functions such as left-click, right-click, drag or selection.",
+        "Wireless communication: the ESP32 sends mouse commands to a compatible computer using the wireless method implemented in the project firmware."
+      ],
+      "objectives": [
+        "Understand the role of an ESP32 microcontroller in an embedded input device.",
+        "Identify the accelerometer and gyroscope functions of the MPU6050.",
+        "Learn how motion data is read over the I²C communication interface.",
+        "Explore calibration, noise filtering and the relationship between hand movement and cursor movement.",
+        "Program push buttons as digital inputs for click and selection actions.",
+        "Understand how wireless communication can connect an embedded controller to a computer.",
+        "Develop skills in prototyping, circuit assembly, testing and debugging."
+      ],
+      "applications": [
+        "Touch-free or gesture-based computer interaction.",
+        "Presentation control, where a user can navigate slides or a pointer while standing away from the computer.",
+        "Assistive and alternative input-device research for users who find a conventional mouse difficult to operate.",
+        "Human–computer interaction demonstrations and educational projects involving motion sensors."
+      ],
+      "skills": "ESP32 programming, I²C communication, accelerometer and gyroscope data handling, sensor calibration, wireless communication, digital input handling, human–computer interaction and troubleshooting.",
+      "images": [
+        {
+          "src": "assets/projects/air-mouse.jpg",
+          "alt": "ESP32 air mouse prototype with MPU6050 module and two buttons"
+        }
+      ],
+      "pages": "14–15",
+      "notes": [
+        {
+          "title": "Build-specific note",
+          "text": "The supplied photograph visibly shows an ESP32 development board, an MPU6050-style motion-sensor module, two push buttons and a battery mounted on a prototyping board. The exact wireless mode, button assignments and computer-side pairing method depend on the firmware and are not confirmed by the photograph alone."
+        }
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3D Printing",
+      "platform": "3D printer and 3D modelling/slicing workflow",
+      "category": "Digital fabrication",
+      "overview": "This project showcases objects produced through 3D printing, including decorative and functional designs such as a small owl-shaped container or holder, a character model and a decorative circular frame. 3D printing is an additive manufacturing process: a digital 3D model is converted into printing instructions, and the printer builds the object layer by layer. Students learn how a digital design can be transformed into a physical object and how shape, dimensions, detail and print quality affect the final result.",
+      "steps": [
+        "Design or select a 3D model using suitable 3D modelling software or a prepared digital model.",
+        "Export the model in a printer-compatible format and open it in slicing software.",
+        "Choose print settings such as layer height, infill, wall thickness, supports and print speed according to the design.",
+        "The slicer converts the model into machine instructions, commonly G-code for an FDM printer.",
+        "The printer deposits material layer by layer to build the object; the finished print may need support removal or basic finishing."
+      ],
+      "objectives": [
+        "Understand the basic principle of additive manufacturing and layer-by-layer fabrication.",
+        "Recognise the steps from digital 3D model to slicing and physical printing.",
+        "Explore 3D shapes, dimensions, scale, geometry and design accuracy.",
+        "Understand how print settings can affect strength, surface finish, time and material use.",
+        "Develop the ability to identify print defects and suggest improvements to a model or its settings.",
+        "Encourage creativity, design thinking, prototyping and iterative problem-solving."
+      ],
+      "applications": [
+        "Rapid prototyping of product parts, enclosures and engineering components.",
+        "Customised household products, holders, decorative objects and accessories.",
+        "Architectural models and design visualisation."
+      ],
+      "skills": "3D modelling workflow, geometry, slicing, printer settings, prototyping and iterative design.",
+      "images": [
+        {
+          "src": "assets/projects/3d-printing.jpg",
+          "alt": "3D-printed owl-shaped holder and decorative frame"
+        }
+      ],
+      "pages": "16–17"
+    }
+  ]
+}
