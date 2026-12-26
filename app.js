@@ -56,6 +56,9 @@ function projectCard(project, index) {
         <a class="project-card-link" href="#${escapeHTML(project.id)}">
           <span>Explore project</span><span aria-hidden="true">↗</span>
         </a>
+        <a class="button button-secondary project-card-download" href="${escapeHTML(project.qrPdf)}" download>
+          Download QR PDF <span aria-hidden="true">↓</span>
+        </a>
       </div>
     </article>`;
 }
@@ -126,7 +129,7 @@ function renderHome(data) {
           <span class="eyebrow">THE PROJECT INDEX</span>
           <h2>Small ideas.<br>Real-world thinking.</h2>
         </div>
-        <p>Browse all eleven builds. Search by project, platform or skill, then open any project for its full story.</p>
+        <p>Browse all eleven builds. Search by project, platform or skill, open a project, or download its individual QR PDF directly from its card.</p>
       </div>
       <div class="project-controls">
         <label class="search-wrap">

@@ -593,6 +593,14 @@ input:focus-visible {
   transform: translate(3px, -3px);
 }
 
+.project-card-download {
+  width: fit-content;
+  min-height: 40px;
+  margin-top: 12px;
+  padding: 0 13px;
+  font-size: 10px;
+}
+
 .empty-results {
   grid-column: 1 / -1;
   padding: 44px 20px;

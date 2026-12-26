@@ -6,7 +6,7 @@ A responsive, searchable portfolio of the eleven projects in the KRM Greater Noi
 
 <https://navjotkumar0162002-hue.github.io/krm-greater-noida-robotics/>
 
-Each project detail page includes a download link for its QR-code PDF. The portfolio-wide QR is available from the home page.
+Each project card and detail page includes a download link for its individual QR-code PDF. The portfolio-wide QR is available from the home page.
 
 ## Preview locally
 
