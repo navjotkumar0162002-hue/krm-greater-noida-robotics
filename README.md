@@ -2,6 +2,12 @@
 
 A responsive, searchable portfolio of the eleven projects in the KRM Greater Noida robotics portfolio PDF. Project pages retain their original overview, working principle, learning objectives, applications, skills, source-page references and project-specific notes.
 
+## Live website
+
+<https://navjotkumar0162002-hue.github.io/krm-greater-noida-robotics/>
+
+Each project detail page includes a download link for its QR-code PDF. The portfolio-wide QR is available from the home page.
+
 ## Preview locally
 
 From this directory, run:

@@ -38,6 +38,7 @@
         "Simple repetitive-motion mechanisms used in automated production."
       ],
       "skills": "Mechanical construction, motor control, sequencing, testing and iterative design.",
+      "qrPdf": "qr-pdfs/01-gymnast.pdf",
       "images": [
         {
           "src": "assets/projects/gymnast.jpg",
@@ -71,6 +72,7 @@
         "Educational autonomous-robotics challenges."
       ],
       "skills": "Sensor calibration, algorithms, feedback control, motor coordination and debugging.",
+      "qrPdf": "qr-pdfs/02-line-following-robot.pdf",
       "images": [
         {
           "src": "assets/projects/line-following-robot.jpg",
@@ -110,6 +112,7 @@
         "Assistive prototypes that detect nearby objects."
       ],
       "skills": "Arduino programming, distance measurement, motor-driver control, decision-making and circuit integration.",
+      "qrPdf": "qr-pdfs/03-obstacle-avoiding-robot.pdf",
       "images": [
         {
           "src": "assets/projects/obstacle-avoiding-robot.jpg",
@@ -143,6 +146,7 @@
         "Loading equipment used in ports and factories."
       ],
       "skills": "Mechanical systems, structural stability, motor sequencing, safe testing and design improvement.",
+      "qrPdf": "qr-pdfs/04-crane.pdf",
       "images": [
         {
           "src": "assets/projects/crane.jpg",
@@ -176,6 +180,7 @@
         "Tele-operated robotic prototypes."
       ],
       "skills": "Wireless communication, Arduino coding, command processing, motor control and system integration.",
+      "qrPdf": "qr-pdfs/05-rc-car.pdf",
       "images": [
         {
           "src": "assets/projects/rc-car.jpg",
@@ -210,6 +215,7 @@
         "Promoting biodiversity and the protection of bees and butterflies."
       ],
       "skills": "LEGO construction, observation, sequencing, understanding plant life cycles, environmental awareness and explaining pollination.",
+      "qrPdf": "qr-pdfs/06-plant-pollination.pdf",
       "images": [
         {
           "src": "assets/projects/plant-pollination.jpg",
@@ -250,6 +256,7 @@
         "Simple human–machine interfaces and educational electronics projects."
       ],
       "skills": "Touch sensing, event-based programming, LED pattern design, state management, creativity and user-interface design.",
+      "qrPdf": "qr-pdfs/07-cat-mood-display.pdf",
       "images": [
         {
           "src": "assets/projects/cat-mood-display.jpg",
@@ -290,6 +297,7 @@
         "Educational projects about precision agriculture and sustainability."
       ],
       "skills": "Environmental sensing, data interpretation, conditional programming, sustainability and automation.",
+      "qrPdf": "qr-pdfs/08-smart-agriculture.pdf",
       "images": [
         {
           "src": "assets/projects/smart-agriculture.jpg",
@@ -325,6 +333,7 @@
         "Exploration of robotic platforms designed to keep people away from hazardous areas."
       ],
       "skills": "Arduino Mega programming, motor-driver control, sensor integration where fitted, fluid delivery, mechanical design, safety planning and troubleshooting.",
+      "qrPdf": "qr-pdfs/09-firefighting-robot.pdf",
       "images": [
         {
           "src": "assets/projects/firefighting-robot.jpg",
@@ -369,6 +378,7 @@
         "Human–computer interaction demonstrations and educational projects involving motion sensors."
       ],
       "skills": "ESP32 programming, I²C communication, accelerometer and gyroscope data handling, sensor calibration, wireless communication, digital input handling, human–computer interaction and troubleshooting.",
+      "qrPdf": "qr-pdfs/10-air-mouse.pdf",
       "images": [
         {
           "src": "assets/projects/air-mouse.jpg",
@@ -410,6 +420,7 @@
         "Architectural models and design visualisation."
       ],
       "skills": "3D modelling workflow, geometry, slicing, printer settings, prototyping and iterative design.",
+      "qrPdf": "qr-pdfs/11-3d-printing.pdf",
       "images": [
         {
           "src": "assets/projects/3d-printing.jpg",

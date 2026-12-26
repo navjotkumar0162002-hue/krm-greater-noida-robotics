@@ -98,6 +98,7 @@ function renderHome(data) {
           <div class="hero-actions">
             <a class="button" href="#projects">Explore all projects <span aria-hidden="true">↓</span></a>
             <a class="button button-secondary" href="#outcomes">See what we learn</a>
+            <a class="button button-secondary" href="qr-pdfs/00-portfolio.pdf" download>Download portfolio QR</a>
           </div>
         </div>
         <div class="hero-art" aria-label="Featured line-following robot project">
@@ -211,6 +212,7 @@ function renderDetail(project, index, data) {
           <p class="detail-platform">${escapeHTML(project.platform)}</p>
           <div class="detail-actions">
             <button class="button copy-link" type="button">Copy project link <span aria-hidden="true">↗</span></button>
+            <a class="button button-secondary" href="${escapeHTML(project.qrPdf)}" download>Download project QR PDF</a>
             <span class="copy-status" role="status" aria-live="polite"></span>
           </div>
         </div>
